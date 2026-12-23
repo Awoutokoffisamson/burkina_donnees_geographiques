@@ -22,6 +22,7 @@ Fichiers géographiques au format Shapefile (.shp, .dbf, .prj, .shx) :
 ## Sources
 - **Population** : INSD - RGPH 2019
 - **Découpage administratif** : Réforme de Juillet 2025
+- **Limites communales d'origine** : GADM (https://gadm.org), soumises à ses [conditions d'utilisation](https://gadm.org/license.html)
 
 ## Auteur
 AWOUTO K. Samson - Élève Ingénieur Statisticien Économiste, ENSAE Dakar
